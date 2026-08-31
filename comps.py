@@ -1366,13 +1366,17 @@ def do_export(date_str: str, out_dir: pathlib.Path, today=None) -> int:
 
 # ---------------------------------------- the numbers the website has to reproduce
 
+# `page: True` also records the local website's whole answer page, so the public
+# one can be held to it word for word. Only the small answer carries it: a
+# 268-comp table would put a quarter of a megabyte of HTML into git every time
+# the saved day is refreshed, and both queries render through the same code.
 EXPECTED_QUERIES = [
     {"name": "toronto-2bed-apartment", "region": "toronto",
      "point": [43.6534, -79.3839], "label": "100 Queen St W, Toronto, ON",
-     "beds": 2, "class": "apartment", "rent": 2800},
+     "beds": 2, "class": "apartment", "rent": 2800, "page": False},
     {"name": "hamilton-3bed-whole", "region": "hamilton",
      "point": [43.2506661, -79.9335818], "label": "14 Butty Place, Hamilton, ON",
-     "beds": 3, "class": "whole", "rent": 3000},
+     "beds": 3, "class": "whole", "rent": 3000, "page": True},
 ]
 
 
@@ -1388,7 +1392,8 @@ def expected_answer(query: dict, date_str: str, today=None) -> dict:
     picked, asking = found["picked"], [r["rent"] for r in found["picked"]]
     allin = [r["all_in"] for r in picked]
     return {
-        "query": {k: query[k] for k in ("name", "region", "point", "beds", "class", "rent")},
+        "query": {k: query[k] for k in
+                  ("name", "region", "point", "label", "beds", "class", "rent")},
         "date": date_str,
         "n": len(picked),
         "median": median(asking), "q1": quantile(asking, 0.25), "q3": quantile(asking, 0.75),
@@ -1402,7 +1407,18 @@ def expected_answer(query: dict, date_str: str, today=None) -> dict:
         "comp_ids": [str(r["id"]) for r in
                      sorted(picked, key=lambda r: ((r["all_in"] or 0), str(r["id"])))],
         "headline": headline(picked, found["spec"], found["hint"], found["coverage"]),
+        # The local website's own answer page, so the public one can be held to
+        # it word for word rather than merely number for number.
+        "html": local_results_html(found) if query.get("page") else None,
     }
+
+
+def local_results_html(found: dict) -> str:
+    """web.py's answer page, trimmed to the part the public page has to reproduce."""
+    import web                      # only the fixture writer needs the local website
+    page = web.render_results(found, "", "")
+    body = page.split('<body><div class="page">\n', 1)[1]
+    return body.split('<p class="links">', 1)[0]
 
 
 def do_export_expected(date_str: str, out_dir: pathlib.Path, today=None) -> int:

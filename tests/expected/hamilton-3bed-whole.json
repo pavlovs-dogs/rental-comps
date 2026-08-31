@@ -1,0 +1,80 @@
+{
+ "query": {
+  "name": "hamilton-3bed-whole",
+  "region": "hamilton",
+  "point": [
+   43.2506661,
+   -79.9335818
+  ],
+  "label": "14 Butty Place, Hamilton, ON",
+  "beds": 3,
+  "class": "whole",
+  "rent": 3000
+ },
+ "date": "2026-08-30",
+ "n": 1,
+ "median": 2800.0,
+ "q1": 2800.0,
+ "q3": 2800.0,
+ "min": 2800.0,
+ "max": 2800.0,
+ "all_in_median": 3110.0,
+ "percentile": 100,
+ "grid": [
+  {
+   "radius": 1.0,
+   "exact": {
+    "n": 0,
+    "median": null
+   },
+   "pm1": {
+    "n": 0,
+    "median": null
+   }
+  },
+  {
+   "radius": 2.0,
+   "exact": {
+    "n": 1,
+    "median": 2800.0
+   },
+   "pm1": {
+    "n": 1,
+    "median": 2800.0
+   }
+  },
+  {
+   "radius": 3.0,
+   "exact": {
+    "n": 1,
+    "median": 2800.0
+   },
+   "pm1": {
+    "n": 3,
+    "median": 1900.0
+   }
+  },
+  {
+   "radius": 5.0,
+   "exact": {
+    "n": 14,
+    "median": 2875.0
+   },
+   "pm1": {
+    "n": 30,
+    "median": 2699.5
+   }
+  }
+ ],
+ "unclassified": 2,
+ "comp_ids": [
+  "1742709616"
+ ],
+ "headline": [
+  "**n = 1** comparable 3-bed whole home (house / townhouse / duplex) within 3 km of 14 Butty Place, Hamilton, ON (feed: hamilton).",
+  "**Only 1 comp — too few to trust a median. Read the sensitivity table below instead.**",
+  "Asking: median $2,800, middle half $2,800–$2,800, range $2,800–$2,800. Est. all-in: median $3,110.",
+  "Your $3,000 sits at the **100th percentile** of asking rent — 100% of these comps ask less."
+ ],
+ "html": "<h1>3-bed whole near 14 Butty Place, Hamilton, ON</h1>\n<p class=\"sub\">Feed: hamilton · 2026-08-30</p>\n<p><strong>n = 1</strong> comparable 3-bed whole home (house / townhouse / duplex) within 3 km of 14 Butty Place, Hamilton, ON (feed: hamilton).</p><p><strong>Only 1 comp — too few to trust a median. Read the sensitivity table below instead.</strong></p><p>Asking: median $2,800, middle half $2,800–$2,800, range $2,800–$2,800. Est. all-in: median $3,110.</p><p>Your $3,000 sits at the <strong>100th percentile</strong> of asking rent — 100% of these comps ask less.</p>\n<h2>The 1 comp</h2>\n<div class=\"wrap\"><table><thead><tr><th>ad</th><th class=\"num\">asking</th><th class=\"num\">est. all-in</th><th>beds</th><th>baths</th><th class=\"num\">ft²</th><th>kind</th><th>laundry</th><th>parking</th><th>included</th><th class=\"num\">km</th><th>neighbourhood</th><th>listed by</th><th>posted</th></tr></thead><tbody><tr><td><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/62-tivoli-drive-hamilton-ontario/1742709616\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"62 TIVOLI Drive Hamilton, Ontario\">62 TIVOLI Drive Hamilton, Ontario</a></td><td class=\"num\"><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/62-tivoli-drive-hamilton-ontario/1742709616\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"62 TIVOLI Drive Hamilton, Ontario\">$2,800</a></td><td class=\"num\">$3,110</td><td>3</td><td>2</td><td class=\"num\"></td><td>whole</td><td>none</td><td>?</td><td>none</td><td class=\"num\">1.3</td><td>Mountview</td><td>agent</td><td>1d ago</td></tr></tbody></table></div>\n<h2>If we widen the net</h2>\n<p class=\"note\">The honest check on the headline: how many comps, and what median, at each\nradius and bedroom tolerance.</p>\n<div class=\"wrap\"><table><thead><tr><th>radius</th><th class=\"num\">n (exactly 3 bed)</th><th class=\"num\">median asking</th><th class=\"num\">n (±1 bed)</th><th class=\"num\">median asking</th></tr></thead><tbody><tr><td>1 km</td><td class=\"num\">0</td><td class=\"num\"></td><td class=\"num\">0</td><td class=\"num\"></td></tr><tr><td>2 km</td><td class=\"num\">1</td><td class=\"num\">$2,800</td><td class=\"num\">1</td><td class=\"num\">$2,800</td></tr><tr><td>3 km ←</td><td class=\"num\">1</td><td class=\"num\">$2,800</td><td class=\"num\">3</td><td class=\"num\">$1,900</td></tr><tr><td>5 km</td><td class=\"num\">14</td><td class=\"num\">$2,875</td><td class=\"num\">30</td><td class=\"num\">$2,700</td></tr></tbody></table></div>\n<h2>Unclassified nearby (2)</h2>\n<p class=\"note\">Same bedrooms, same radius, but the ad never says what kind of unit it is.\nThese are in <strong>no</strong> statistic above — check them by hand.</p>\n<div class=\"wrap\"><table><thead><tr><th>ad</th><th class=\"num\">asking</th><th class=\"num\">est. all-in</th><th>beds</th><th>baths</th><th class=\"num\">ft²</th><th>kind</th><th>laundry</th><th>parking</th><th>included</th><th class=\"num\">km</th><th>neighbourhood</th><th>listed by</th><th>posted</th></tr></thead><tbody><tr><td><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/149-clifton-downs-road-hamilton-ontario/1741258463\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"149 CLIFTON DOWNS Road Hamilton, Ontario\">149 CLIFTON DOWNS Road Hamilton, Ontario</a></td><td class=\"num\"><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/149-clifton-downs-road-hamilton-ontario/1741258463\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"149 CLIFTON DOWNS Road Hamilton, Ontario\">$2,250</a></td><td class=\"num\">$2,560</td><td>3</td><td>1</td><td class=\"num\"></td><td>unknown</td><td>none</td><td>?</td><td>none</td><td class=\"num\">3.0</td><td>Gilbert</td><td>agent</td><td>32d ago</td></tr><tr><td><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/100-beddoe-drive-unit-85-hamilton-ontario/1742708215\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"100 BEDDOE Drive Unit# 85 Hamilton, Ontario\">100 BEDDOE Drive Unit# 85 Hamilton, Ontario</a></td><td class=\"num\"><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/100-beddoe-drive-unit-85-hamilton-ontario/1742708215\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"100 BEDDOE Drive Unit# 85 Hamilton, Ontario\">$3,200</a></td><td class=\"num\">$3,510</td><td>3</td><td>3</td><td class=\"num\"></td><td>unknown</td><td>none</td><td>?</td><td>none</td><td class=\"num\">2.4</td><td></td><td>agent</td><td>1d ago</td></tr></tbody></table></div>\n<hr>\n<p class=\"note\">Where the ads came from: parsed 1410, usable 781, posted over 45 days ago 544, same unit posted twice 61, no asking rent 22, rent outside $400–$20000 2.</p>\n<p class=\"note\">Ads reachable in each feed: Hamilton 1,410 of 1,410.</p>\n<p class=\"note\">All-in = asking rent + $90 heat + $110 hydro + $40 water + $70 internet for whichever the ad marks as <em>not</em> included. An ad that says nothing about a utility is not charged for it.</p>\n"
+}
