@@ -1,11 +1,51 @@
+# Once a day: download every region's rental feed, turn it into the website's
+# data files, and publish the site. Nothing is committed — the ads live only in
+# the published page, which is rebuilt from scratch tomorrow.
 name: refresh
+
 on:
+  schedule:
+    - cron: "0 10 * * *"      # 06:00 in Toronto (EDT)
   workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  probe:
+  build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
-      - name: Can this machine download a Kijiji feed?
-        run: uv run comps.py fetch --regions hamilton
+
+      - name: Download today's listings
+        # A page at a time with a polite pause, so about ten minutes for the six
+        # feeds. Kijiji stops paging at 100 pages, which the export discloses.
+        run: uv run comps.py fetch --regions toronto,peel,york,halton,durham,hamilton
+
+      - name: Work out what the page needs
+        run: uv run comps.py export --out site/data
+
+      - name: Check the tool still agrees with itself
+        run: uv run test_comps.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
