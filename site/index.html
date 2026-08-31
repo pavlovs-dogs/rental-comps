@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rental comps</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><div class="page">
+
+<div id="form-panel">
+  <h1>Rental comps</h1>
+  <p class="sub">What are comparable places asking near this address?</p>
+  <div class="msg" id="message" hidden></div>
+  <form id="ask">
+    <fieldset>
+      <label class="top" for="address">Address</label>
+      <input type="text" id="address" name="address"
+             placeholder="14 Butty Place, Hamilton, ON" autofocus>
+    </fieldset>
+    <div class="row">
+      <div>
+        <label class="top" for="beds">Bedrooms <span class="note">(0 = bachelor)</span></label>
+        <input type="number" id="beds" name="beds" min="0" max="5" step="1" required>
+      </div>
+      <div>
+        <label class="top" for="rent">Your rent <span class="note">(optional)</span></label>
+        <input type="number" id="rent" name="rent" min="0" step="10" placeholder="2800">
+      </div>
+    </div>
+    <fieldset class="kind">
+      <legend>Kind of unit</legend>
+      <label><input type="radio" name="class" value="whole" required> Whole home —
+        <span>a house, townhouse or duplex you get all of</span></label>
+      <label><input type="radio" name="class" value="apartment" required> Apartment or condo —
+        <span>a unit in an apartment building or condo</span></label>
+      <label><input type="radio" name="class" value="split" required> Split unit —
+        <span>a basement, main-floor or upper unit carved out of a house</span></label>
+    </fieldset>
+    <details id="more">
+      <summary>More settings</summary>
+      <div class="row">
+        <div>
+          <label class="top" for="radius_km">Radius (km)</label>
+          <input type="number" id="radius_km" name="radius_km" min="0.5" max="25" step="0.5"
+                 value="3.0">
+        </div>
+        <div>
+          <label class="top" for="beds_slack">Bedroom slack</label>
+          <select id="beds_slack" name="beds_slack">
+            <option value="0" selected>0 — exactly this many</option>
+            <option value="1">1 — allow one more or fewer</option>
+          </select>
+        </div>
+      </div>
+      <p><label class="check"><input type="checkbox" name="in_unit_laundry" value="on">
+        Only places with laundry in the unit</label></p>
+      <label class="top" for="regions">Feed to search <span class="note">(optional)</span></label>
+      <select id="regions" name="regions">
+        <option value="">left blank, the address picks the feed</option>
+        <option value="toronto">City of Toronto</option>
+        <option value="peel">Mississauga / Peel</option>
+        <option value="york">Markham / York</option>
+        <option value="halton">Oakville / Halton</option>
+        <option value="durham">Oshawa / Durham</option>
+        <option value="hamilton">Hamilton</option>
+      </select>
+    </details>
+    <p><button type="submit" id="go">Find the comps</button></p>
+  </form>
+  <p class="note" id="freshness"></p>
+</div>
+
+<div id="results-panel" hidden></div>
+
+<p class="foot">Listings are from <a href="https://www.kijiji.ca/" target="_blank"
+   rel="noopener noreferrer">Kijiji</a> ads, refreshed once a day (last: <span
+   id="last-date">—</span>). Addresses are located by <a
+   href="https://nominatim.org/" target="_blank" rel="noopener noreferrer">OpenStreetMap
+   Nominatim</a>. This page stores nothing.</p>
+
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
