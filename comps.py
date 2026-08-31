@@ -36,6 +36,7 @@ import time
 HERE = pathlib.Path(__file__).resolve().parent
 RAW_DIR = HERE / "data" / "raw"
 COMPS_DIR = HERE / "comps"
+SITE_DATA_DIR = HERE / "site" / "data"
 GEOCACHE_PATH = HERE / "data" / "geocache.json"
 
 CONFIG = {
@@ -624,12 +625,20 @@ def hist_bins(asking: list[float], allin: list[float], width=None, top=None) -> 
 
 # ------------------------------------------------------------ picking the comps
 
-def prepare(rows: list[dict], point: tuple[float, float] | None, today=None):
+FROM_CONFIG = object()      # "use CONFIG['MAX_AGE_DAYS']", so None can mean "no limit"
+
+
+def prepare(rows: list[dict], point: tuple[float, float] | None, today=None,
+            max_age_days=FROM_CONFIG):
     """Add class, bedrooms, distance and all-in to every ad; drop the unusable.
 
     Returns (usable rows, a tally of what was dropped and why). The tally is
     printed every run: it is the cheapest way to notice a broken parser.
+
+    `max_age_days=None` keeps stale ads: the website exports one file a day and
+    filters by age in the browser, so the file must still hold the older ads.
     """
+    max_age = CONFIG["MAX_AGE_DAYS"] if max_age_days is FROM_CONFIG else max_age_days
     import collections
     out, tally = [], collections.Counter()
     for row in rows:
@@ -652,8 +661,9 @@ def prepare(rows: list[dict], point: tuple[float, float] | None, today=None):
             tally["no map point"] += 1
         elif item["beds"] is None:
             tally["no bedroom count"] += 1
-        elif item["age_days"] is not None and item["age_days"] > CONFIG["MAX_AGE_DAYS"]:
-            tally["posted over %d days ago" % CONFIG["MAX_AGE_DAYS"]] += 1
+        elif (max_age is not None and item["age_days"] is not None
+                and item["age_days"] > max_age):
+            tally["posted over %d days ago" % max_age] += 1
         else:
             out.append(item)
 
@@ -1252,6 +1262,161 @@ def write_csv(path: pathlib.Path, picked: list[dict], unknown: list[dict]):
                                 [row.get("id"), row.get("title"), row.get("url")])
 
 
+# ------------------------------------------------- the website's daily data file
+
+BY_WORDS = {"ownr": "landlord", "reprofessional": "agent"}
+TITLE_EXPORT_CHARS = 80        # long enough for the hover text, short enough to ship
+
+
+def export_ad(row: dict) -> dict:
+    """One prepared ad as the short-keyed record the website reads.
+
+    Short keys because the file is downloaded by every visitor: a day of Toronto
+    is ~3,500 ads. Everything the page prints is computed HERE, in Python, so the
+    browser never re-derives a number the command line already knows. No
+    description text is ever written out.
+    """
+    beds_value = _num(row.get("beds_raw"))
+    out = {
+        "i": row.get("id"),
+        "u": row.get("url") or "",
+        "t": (row.get("title") or "")[:TITLE_EXPORT_CHARS],
+        "r": row.get("rent"),
+        "a": row.get("all_in"),
+        "b": row.get("beds"),
+        "ba": baths_label(row.get("baths_raw")),
+        "k": row.get("klass"),
+        "l": _laundry(row),
+        "p": _plain(row.get("parking")),
+        "inc": included_utilities(row),
+        "la": row.get("lat"),
+        "lo": row.get("lon"),
+        "n": row.get("neighbourhood") or "",
+        "by": BY_WORDS.get(row.get("by") or "", "?"),
+        "d": row.get("age_days"),
+    }
+    if beds_value is not None and beds_value - int(beds_value) >= 0.5:
+        out["bd"] = 1
+    if row.get("sqft"):
+        out["sf"] = row["sqft"]
+    if not utilities_known(row):
+        out["ur"] = 1
+    return out
+
+
+def export_region(region: str, date_str: str, today=None) -> dict | None:
+    """That region's saved day as {file body, index entry}, or None if nothing saved."""
+    rows = load_raw(region, date_str)
+    if not rows:
+        return None
+    day = today or datetime.date.fromisoformat(date_str)
+
+    # Three passes over the same day, each answering a different question:
+    keep, _ = prepare(rows, None, day, max_age_days=None)   # what the page ships
+    fresh, _ = prepare(rows, None, day)                     # what the feed covers
+    _, tally = prepare(rows, (0.0, 0.0), day)               # the "where from" footer;
+    # any map point gives the same tally — distance never drops an ad, it only
+    # decides whether the ad HAS a point.
+
+    ads = [export_ad(r) for r in keep if r["klass"] != "shared"]
+    cov = coverage([region], date_str, rows, day)[0]
+    entry = {
+        "label": REGIONS.get(region, {}).get("label", region),
+        "usable": len(ads),
+        "reachable": cov["reachable"],
+        "advertised": cov["advertised"],
+        "capped": cov["capped"],
+        "oldest_bump_days": cov["days_back"],
+        # The website recomputes the edge-of-the-feed hint, so it needs the same
+        # trimmed box the command line measures, over the same age-filtered ads.
+        "box": list(bounding_box(fresh) or []),
+        "tally": [[k, v] for k, v in tally.items()],
+    }
+    body = {"region": region, "label": entry["label"], "date": date_str, "ads": ads}
+    return {"body": body, "entry": entry}
+
+
+def do_export(date_str: str, out_dir: pathlib.Path, today=None) -> int:
+    """Write site/data/<region>.json for every region saved on that day, plus index.json."""
+    out_dir = pathlib.Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    index = {"date": date_str,
+             "generated": datetime.datetime.now(datetime.UTC).replace(
+                 microsecond=0).isoformat().replace("+00:00", "Z"),
+             "regions": {}}
+    for region in REGIONS:
+        if region == "gta":
+            continue
+        found = export_region(region, date_str, today)
+        if found is None:
+            print(f"  {region}: no saved pages for {date_str}, skipped")
+            continue
+        (out_dir / f"{region}.json").write_text(
+            json.dumps(found["body"], ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8")
+        index["regions"][region] = found["entry"]
+        print(f"  {region}: {len(found['body']['ads']):,} ads -> {out_dir / (region + '.json')}")
+    if not index["regions"]:
+        raise CompsError(f"nothing saved for {date_str}; run `uv run comps.py fetch` first")
+    (out_dir / "index.json").write_text(
+        json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"  index -> {out_dir / 'index.json'}")
+    return 0
+
+
+# ---------------------------------------- the numbers the website has to reproduce
+
+EXPECTED_QUERIES = [
+    {"name": "toronto-2bed-apartment", "region": "toronto",
+     "point": [43.6534, -79.3839], "label": "100 Queen St W, Toronto, ON",
+     "beds": 2, "class": "apartment", "rent": 2800},
+    {"name": "hamilton-3bed-whole", "region": "hamilton",
+     "point": [43.2506661, -79.9335818], "label": "14 Butty Place, Hamilton, ON",
+     "beds": 3, "class": "whole", "rent": 3000},
+]
+
+
+def expected_answer(query: dict, date_str: str, today=None) -> dict:
+    """Every number the website must match, for one fixed query, from the CLI's own path."""
+    day = today or datetime.date.fromisoformat(date_str)
+    spec = {"beds": query["beds"], "class": query["class"],
+            "radius_km": CONFIG["RADIUS_KM"], "beds_slack": CONFIG["BEDS_SLACK"],
+            "in_unit_laundry": False, "rent": query["rent"], "label": query["label"],
+            "address": None, "point": tuple(query["point"]), "offline": True,
+            "exclude_id": None}
+    found = answer(spec, [query["region"]], date_str, day)
+    picked, asking = found["picked"], [r["rent"] for r in found["picked"]]
+    allin = [r["all_in"] for r in picked]
+    return {
+        "query": {k: query[k] for k in ("name", "region", "point", "beds", "class", "rent")},
+        "date": date_str,
+        "n": len(picked),
+        "median": median(asking), "q1": quantile(asking, 0.25), "q3": quantile(asking, 0.75),
+        "min": min(asking) if asking else None, "max": max(asking) if asking else None,
+        "all_in_median": median(allin),
+        "percentile": percentile_of(query["rent"], asking),
+        "grid": found["grid"],
+        "unclassified": len(found["unknown"]),
+        # Ties on all-in are broken by id, so a reshuffle of equal-cost ads on
+        # either side of the port cannot fail the comparison.
+        "comp_ids": [str(r["id"]) for r in
+                     sorted(picked, key=lambda r: ((r["all_in"] or 0), str(r["id"])))],
+        "headline": headline(picked, found["spec"], found["hint"], found["coverage"]),
+    }
+
+
+def do_export_expected(date_str: str, out_dir: pathlib.Path, today=None) -> int:
+    out_dir = pathlib.Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for query in EXPECTED_QUERIES:
+        found = expected_answer(query, date_str, today)
+        path = out_dir / f"{query['name']}.json"
+        path.write_text(json.dumps(found, indent=1, ensure_ascii=False) + "\n",
+                        encoding="utf-8")
+        print(f"  {query['name']}: n={found['n']} -> {path}")
+    return 0
+
+
 # --------------------------------------------------------------- a pasted ad
 
 LIKE_RE = re.compile(r"kijiji\.ca/v-[a-z-]+/([a-z0-9-]+)/[^/]*/(\d+)", re.I)
@@ -1430,9 +1595,10 @@ def do_run(args, today=None) -> int:
     return 0
 
 
-def main(argv=None) -> int:
+def main(argv=None, today=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("command", nargs="?", default="run", choices=["run", "fetch"])
+    parser.add_argument("command", nargs="?", default="run",
+                        choices=["run", "fetch", "export", "export-expected"])
     parser.add_argument("--address", default=None, help="street address in the GTA or Hamilton")
     parser.add_argument("--near", default=None, help="lat,lon instead of an address")
     parser.add_argument("--like", default=None, help="a Kijiji ad link to copy the specs from")
@@ -1445,7 +1611,16 @@ def main(argv=None) -> int:
     parser.add_argument("--in-unit-laundry", action="store_true")
     parser.add_argument("--regions", default=None, help="comma-separated feed names")
     parser.add_argument("--date", default=None, help="YYYY-MM-DD of a saved download")
+    parser.add_argument("--out", default=None,
+                        help="where export writes (default site/data)")
     args = parser.parse_args(argv)
+
+    if args.command == "export":
+        date_str = args.date or _today(today).isoformat()
+        return do_export(date_str, args.out or SITE_DATA_DIR)
+    if args.command == "export-expected":
+        date_str = args.date or _today(today).isoformat()
+        return do_export_expected(date_str, args.out or (HERE / "tests" / "expected"))
 
     if args.command == "fetch":
         date_str = args.date or datetime.date.today().isoformat()

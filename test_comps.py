@@ -796,6 +796,109 @@ def _state(listings, total=1000):
     return state
 
 
+# ------------------------------------------------ the website's daily data file
+
+AD_KEYS = {"i", "u", "t", "r", "a", "b", "ba", "k", "l", "p", "inc", "la", "lo",
+           "n", "by", "d"}
+OPTIONAL_AD_KEYS = {"bd", "sf", "ur"}
+
+
+def test_export_writes_only_the_keys_the_website_reads(tmp_path, monkeypatch, page):
+    monkeypatch.setattr(comps, "RAW_DIR", tmp_path)
+    _write_page(tmp_path / "2026-08-30" / "hamilton", 1, [])
+    (tmp_path / "2026-08-30" / "hamilton" / "p0001.json").write_text(
+        json.dumps(page), encoding="utf-8")
+
+    found = comps.export_region("hamilton", "2026-08-30", TODAY)
+    ads = found["body"]["ads"]
+    assert ads
+    for ad in ads:
+        assert AD_KEYS <= set(ad), f"missing {AD_KEYS - set(ad)}"
+        assert set(ad) - AD_KEYS <= OPTIONAL_AD_KEYS, f"extra {set(ad) - AD_KEYS}"
+    assert found["body"]["region"] == "hamilton"
+    assert found["body"]["date"] == "2026-08-30"
+    assert found["body"]["label"] == "Hamilton"
+
+
+def test_export_never_ships_an_ads_description(tmp_path, monkeypatch, page):
+    """The descriptions are megabytes of sales copy, and not ours to republish."""
+    monkeypatch.setattr(comps, "RAW_DIR", tmp_path)
+    day = tmp_path / "2026-08-30" / "hamilton"
+    day.mkdir(parents=True)
+    (day / "p0001.json").write_text(json.dumps(page), encoding="utf-8")
+
+    rows = comps.load_raw("hamilton", "2026-08-30")
+    blurbs = [r["description"] for r in rows if len(r.get("description") or "") > 40]
+    assert blurbs, "the fixture should have at least one wordy ad"
+
+    blob = json.dumps(comps.export_region("hamilton", "2026-08-30", TODAY)["body"])
+    assert "description" not in blob
+    for text in blurbs:
+        assert text[:40] not in blob
+
+
+def test_export_leaves_out_room_shares_and_keeps_everything_else(tmp_path, monkeypatch):
+    monkeypatch.setattr(comps, "RAW_DIR", tmp_path)
+    _write_page(tmp_path / "2026-08-30" / "hamilton", 1, [
+        _listing(id="unit", title="2 bedroom apartment",
+                 attrs={"numberbedrooms": "2", "unittype": "apartment"}),
+        _listing(id="share", title="Room for rent in a shared house", coords=(43.26, -79.88),
+                 attrs={"numberbedrooms": "2"}),
+        _listing(id="old", title="2 bedroom apartment", coords=(43.27, -79.89),
+                 attrs={"numberbedrooms": "2", "unittype": "apartment"},
+                 posted="2026-01-01T00:00:00.000Z"),
+    ])
+    ads = comps.export_region("hamilton", "2026-08-30", TODAY)["body"]["ads"]
+    ids = [a["i"] for a in ads]
+    assert "share" not in ids                       # never a comp, never shown
+    assert ids == ["unit", "old"]                   # stale ads ship; the page filters
+    assert [a["d"] for a in ads] == [10, 241]
+
+
+def test_export_counts_match_what_prepare_kept(tmp_path, monkeypatch, page):
+    monkeypatch.setattr(comps, "RAW_DIR", tmp_path)
+    day = tmp_path / "2026-08-30" / "hamilton"
+    day.mkdir(parents=True)
+    (day / "p0001.json").write_text(json.dumps(page), encoding="utf-8")
+
+    rows = comps.load_raw("hamilton", "2026-08-30")
+    kept, _ = comps.prepare(rows, None, TODAY, max_age_days=None)
+    wanted = [r for r in kept if r["klass"] != "shared"]
+
+    found = comps.export_region("hamilton", "2026-08-30", TODAY)
+    assert [a["i"] for a in found["body"]["ads"]] == [r["id"] for r in wanted]
+    assert found["entry"]["usable"] == len(wanted)
+    assert found["entry"]["reachable"] == len(rows)
+    assert found["entry"]["advertised"] > 100
+    assert len(found["entry"]["box"]) == 4
+    assert dict(found["entry"]["tally"])["parsed"] == len(rows)
+
+
+def test_export_writes_a_file_per_region_and_an_index(tmp_path, monkeypatch):
+    monkeypatch.setattr(comps, "RAW_DIR", tmp_path)
+    _write_page(tmp_path / "2026-08-30" / "hamilton", 1,
+                [_listing(id="a", attrs={"numberbedrooms": "2", "unittype": "apartment"})])
+    out = tmp_path / "site-data"
+    comps.do_export("2026-08-30", out, TODAY)
+
+    index = json.loads((out / "index.json").read_text(encoding="utf-8"))
+    assert index["date"] == "2026-08-30"
+    assert index["generated"].endswith("Z")
+    assert list(index["regions"]) == ["hamilton"]      # the others saved nothing
+    assert index["regions"]["hamilton"]["label"] == "Hamilton"
+    assert index["regions"]["hamilton"]["usable"] == 1
+    assert json.loads((out / "hamilton.json").read_text(encoding="utf-8"))["ads"]
+    assert not (out / "toronto.json").exists()
+
+
+def test_prepare_can_be_told_to_keep_stale_ads():
+    rows = [_ad("fresh"),
+            _ad("stale", rent=2500, posted="2026-01-01T00:00:00.000Z")]
+    kept, tally = comps.prepare(rows, POINT, TODAY, max_age_days=None)
+    assert sorted(r["id"] for r in kept) == ["fresh", "stale"]
+    assert "posted over 45 days ago" not in tally
+
+
 if __name__ == "__main__":
     # So `uv run test_comps.py` works: uv reads the dependency block at the top of
     # this file, then we hand control to pytest. Plain `uv run pytest` would run
