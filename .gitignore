@@ -1,0 +1,10 @@
+# downloaded Kijiji pages (regenerable, large) and the address cache
+data/raw/
+data/geocache.json
+# reports written by the local tool (may contain searched addresses)
+comps/
+# generated site data
+site/data/
+__pycache__/
+*.pyc
+.DS_Store

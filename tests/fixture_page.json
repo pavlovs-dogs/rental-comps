@@ -1,0 +1,1680 @@
+{
+ "ROOT_QUERY": {
+  "searchResultsPageByUrl:/b-apartments-condos/hamilton/c37l80014": {
+   "__typename": "SearchResultsPage",
+   "pagination": {
+    "__typename": "Pagination",
+    "offset": 0,
+    "limit": 40,
+    "totalCount": 1410
+   },
+   "results": {
+    "mainListings({\"pagination\":{\"limit\":40,\"offset\":0}})": [
+     {
+      "__ref": "RealEstateListing:1742787650"
+     },
+     {
+      "__ref": "RealEstateListing:1737589139"
+     },
+     {
+      "__ref": "RealEstateListing:1741363459"
+     },
+     {
+      "__ref": "RealEstateListing:1742775489"
+     },
+     {
+      "__ref": "RealEstateListing:1742784930"
+     }
+    ]
+   }
+  }
+ },
+ "RealEstateListing:1742787650": {
+  "__typename": "RealEstateListing",
+  "id": "1742787650",
+  "title": "Basement For Rent",
+  "description": "This place is for One Person Occupancy This large basement offers approximately 1,200 sq. ft. of usable living space. The generous layout provides plenty of room for a spacious bedroom, a separate ...",
+  "imageCount": 4,
+  "imageUrls": [
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/63/63ce1380-90fd-4412-b1a2-9872d4e803c5?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/eb/eba961e7-6d07-43e9-b03b-8dc8bb8d6c87?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1e/1e88d10c-b889-4dae-b2db-2153c9631f17?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b7/b735ce6b-9fb3-4c2b-aa07-d24e7154ed28?rule=kijijica-200-jpg"
+  ],
+  "categoryId": 37,
+  "url": "https://www.kijiji.ca/v-apartments-condos/hamilton/basement-for-rent/1742787650",
+  "activationDate": "2026-08-30T22:21:24.000Z",
+  "sortingDate": "2026-08-30T22:21:24.000Z",
+  "adSource": "ORGANIC",
+  "location": {
+   "__typename": "RealEstateListingLocation",
+   "id": 80014,
+   "name": "Hamilton",
+   "address": "Hamilton, ON L9B 0A5",
+   "distance": null,
+   "nearestIntersection": [
+    "Upper Paradise Road",
+    "Sunbeam Drive"
+   ],
+   "coordinates": {
+    "__typename": "LocationCoordinates",
+    "latitude": 43.21003,
+    "longitude": -79.92259
+   },
+   "neighbourhoodInfo": {
+    "__ref": "NeighbourhoodInfo:g10_dpxjv6cz"
+   }
+  },
+  "price": {
+   "__typename": "StandardAmountPrice",
+   "type": "FIXED",
+   "amount": 130000,
+   "originalAmount": null
+  },
+  "flags": {
+   "__typename": "RealEstateListingFlags",
+   "categorySpecificBadge": false,
+   "priceDrop": false,
+   "showcase": false,
+   "topAd": false,
+   "highlight": false,
+   "shippedBySeller": null,
+   "isPromotionProvTopAd": null,
+   "isPromotionTopAd": null,
+   "virtualTour": false
+  },
+  "posterInfo": {
+   "__typename": "PosterInfo",
+   "posterId": "1045783923",
+   "rating": null,
+   "verified": false
+  },
+  "attributes": {
+   "__typename": "RealEstateListingAttributes",
+   "all": [
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "heat",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dateavailable",
+     "canonicalValues": [
+      "2026-08-30T00:00:00Z"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "hydro",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "yard",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "visualaids",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "barrierfreeentrancesandramps",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberparkingspots",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "balcony",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinbuilding",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "elevator",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbathrooms",
+     "canonicalValues": [
+      "10"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "furnished",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "wheelchairaccessible",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "cabletv",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbedrooms",
+     "canonicalValues": [
+      "1.5"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "accessiblewashroomsinsuite",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "bicycleparking",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "forrentbyhousing",
+     "canonicalValues": [
+      "ownr"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "concierge",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "braillelabels",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "unittype",
+     "canonicalValues": [
+      "basement-apartment"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "fridgefreezer",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dishwasher",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "pool",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinunit",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "petsallowed",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "areainfeet",
+     "canonicalValues": [
+      "1200"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "water",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "audioprompts",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "airconditioning",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "twentyfourhoursecurity",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "smokingpermitted",
+     "canonicalValues": [
+      "2"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "agreementtype",
+     "canonicalValues": [
+      "month-to-month"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "storagelocker",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "gym",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "internet",
+     "canonicalValues": [
+      "1"
+     ]
+    }
+   ]
+  }
+ },
+ "NeighbourhoodInfo:g10_dpxjv6cz": {
+  "__typename": "NeighbourhoodInfo",
+  "id": "g10_dpxjv6cz",
+  "name": "Falkirk West"
+ },
+ "RealEstateListing:1737589139": {
+  "__typename": "RealEstateListing",
+  "id": "1737589139",
+  "title": "Executive 2-bedroom Suite for Rent in Hamilton Mountain.",
+  "description": "Executive 2 bedroom basement suite in Huntington neighbourhood in East Hamilton Mountain situated within walking distance of essential amenities, local parks, and schools. Property Highlights: Newly ...",
+  "imageCount": 6,
+  "imageUrls": [
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/16/16daefcc-db28-4b44-bf73-5f1e82b83465?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/4a/4ac394cb-ca7c-4ab7-86e0-19eab6d45009?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9d/9d06d0fa-93b3-46b9-b8b1-985021b3d6d2?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/cf/cf279a9a-95f5-48cd-a35e-93bf3e89dcfe?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ee/eee4abe7-a1df-4a39-846a-161deb76021b?rule=kijijica-200-jpg"
+  ],
+  "categoryId": 37,
+  "url": "https://www.kijiji.ca/v-apartments-condos/hamilton/executive-2-bedroom-suite-for-rent-in-hamilton-mountain/1737589139",
+  "activationDate": "2026-05-14T21:21:26.000Z",
+  "sortingDate": "2026-08-30T22:14:18.000Z",
+  "adSource": "ORGANIC",
+  "location": {
+   "__typename": "RealEstateListingLocation",
+   "id": 80014,
+   "name": "Hamilton",
+   "address": "Hamilton, ON L8T 3W4",
+   "distance": null,
+   "nearestIntersection": [
+    "Upper Ottawa Street",
+    "Broker Drive"
+   ],
+   "coordinates": {
+    "__typename": "LocationCoordinates",
+    "latitude": 43.22073,
+    "longitude": -79.82932
+   },
+   "neighbourhoodInfo": {
+    "__ref": "NeighbourhoodInfo:g10_dpxjzecf"
+   }
+  },
+  "price": {
+   "__typename": "StandardAmountPrice",
+   "type": "FIXED",
+   "amount": 165000,
+   "originalAmount": null
+  },
+  "flags": {
+   "__typename": "RealEstateListingFlags",
+   "categorySpecificBadge": false,
+   "priceDrop": false,
+   "showcase": false,
+   "topAd": false,
+   "highlight": false,
+   "shippedBySeller": null,
+   "isPromotionProvTopAd": null,
+   "isPromotionTopAd": null,
+   "virtualTour": false
+  },
+  "posterInfo": {
+   "__typename": "PosterInfo",
+   "posterId": "1021696345",
+   "rating": null,
+   "verified": false
+  },
+  "attributes": {
+   "__typename": "RealEstateListingAttributes",
+   "all": [
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "heat",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dateavailable",
+     "canonicalValues": [
+      "2026-08-17T00:00:00Z"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "hydro",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "yard",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "visualaids",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "barrierfreeentrancesandramps",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberparkingspots",
+     "canonicalValues": [
+      "2"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "balcony",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinbuilding",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "elevator",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbathrooms",
+     "canonicalValues": [
+      "10"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "furnished",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "wheelchairaccessible",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "cabletv",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbedrooms",
+     "canonicalValues": [
+      "2"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "accessiblewashroomsinsuite",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "bicycleparking",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "forrentbyhousing",
+     "canonicalValues": [
+      "ownr"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "concierge",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "braillelabels",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "unittype",
+     "canonicalValues": [
+      "basement-apartment"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "fridgefreezer",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dishwasher",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "pool",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinunit",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "petsallowed",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "areainfeet",
+     "canonicalValues": [
+      "910"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "water",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "audioprompts",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "airconditioning",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "twentyfourhoursecurity",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "smokingpermitted",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "agreementtype",
+     "canonicalValues": [
+      "one-year"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "storagelocker",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "gym",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "rentalsvirtualoptions",
+     "canonicalValues": [
+      "onlineapplication"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "internet",
+     "canonicalValues": [
+      "0"
+     ]
+    }
+   ]
+  }
+ },
+ "NeighbourhoodInfo:g10_dpxjzecf": {
+  "__typename": "NeighbourhoodInfo",
+  "id": "g10_dpxjzecf",
+  "name": "Huntington"
+ },
+ "RealEstateListing:1741363459": {
+  "__typename": "RealEstateListing",
+  "id": "1741363459",
+  "title": "Mountain 1-Bed Condo – Heat, Water & Internet Included + Hydro",
+  "description": "Bright and well-maintained one-bedroom condo available on Hamilton Mountain for **$1600 per month plus hydro**. Heat, water and internet are included. This approximately 500 sq. ft. sixth-floor unit ...",
+  "imageCount": 11,
+  "imageUrls": [
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/81/811ca3ea-5b5e-4328-803d-f1f5d56b21b3?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/4e/4eec59aa-d21b-4ad1-bba7-0c9f9492f307?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/fe/fe80d324-dc92-418b-a62b-7d2aac43ff54?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1e/1ec29592-17f4-43e8-82a2-d58ac21a25c5?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2b/2b8fc750-122c-4143-b67b-79ba9222ac93?rule=kijijica-200-jpg"
+  ],
+  "categoryId": 37,
+  "url": "https://www.kijiji.ca/v-apartments-condos/hamilton/mountain-1-bed-condo-heat-water-internet-included-hydro/1741363459",
+  "activationDate": "2026-07-31T16:31:46.000Z",
+  "sortingDate": "2026-08-30T22:00:54.000Z",
+  "adSource": "ORGANIC",
+  "location": {
+   "__typename": "RealEstateListingLocation",
+   "id": 80014,
+   "name": "Hamilton",
+   "address": "Hamilton, ON L8V 2R8",
+   "distance": null,
+   "nearestIntersection": [
+    "Concession Street",
+    "Summit Avenue"
+   ],
+   "coordinates": {
+    "__typename": "LocationCoordinates",
+    "latitude": 43.24203,
+    "longitude": -79.85234
+   },
+   "neighbourhoodInfo": {
+    "__ref": "NeighbourhoodInfo:g10_dpxjyyyr"
+   }
+  },
+  "price": {
+   "__typename": "StandardAmountPrice",
+   "type": "FIXED",
+   "amount": 160000,
+   "originalAmount": 170000
+  },
+  "flags": {
+   "__typename": "RealEstateListingFlags",
+   "categorySpecificBadge": false,
+   "priceDrop": true,
+   "showcase": false,
+   "topAd": false,
+   "highlight": false,
+   "shippedBySeller": null,
+   "isPromotionProvTopAd": null,
+   "isPromotionTopAd": null,
+   "virtualTour": false
+  },
+  "posterInfo": {
+   "__typename": "PosterInfo",
+   "posterId": "67861371",
+   "rating": null,
+   "verified": false
+  },
+  "attributes": {
+   "__typename": "RealEstateListingAttributes",
+   "all": [
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "heat",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dateavailable",
+     "canonicalValues": [
+      "2026-09-01T00:00:00Z"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "hydro",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "yard",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "visualaids",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "barrierfreeentrancesandramps",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberparkingspots",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "balcony",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinbuilding",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "elevator",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbathrooms",
+     "canonicalValues": [
+      "10"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "furnished",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "wheelchairaccessible",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "cabletv",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbedrooms",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "accessiblewashroomsinsuite",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "bicycleparking",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "forrentbyhousing",
+     "canonicalValues": [
+      "ownr"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "concierge",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "braillelabels",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "unittype",
+     "canonicalValues": [
+      "condo"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "fridgefreezer",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dishwasher",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "pool",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinunit",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "petsallowed",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "areainfeet",
+     "canonicalValues": [
+      "500"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "water",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "audioprompts",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "airconditioning",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "twentyfourhoursecurity",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "smokingpermitted",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "agreementtype",
+     "canonicalValues": [
+      "one-year"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "storagelocker",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "gym",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "rentalsvirtualoptions",
+     "canonicalValues": [
+      "onlineapplication"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "internet",
+     "canonicalValues": [
+      "1"
+     ]
+    }
+   ]
+  }
+ },
+ "NeighbourhoodInfo:g10_dpxjyyyr": {
+  "__typename": "NeighbourhoodInfo",
+  "id": "g10_dpxjyyyr",
+  "name": "Eastmount"
+ },
+ "RealEstateListing:1742775489": {
+  "__typename": "RealEstateListing",
+  "id": "1742775489",
+  "title": "House For Rent",
+  "description": "This spacious. 2400 sq house with finished basement . open-concept layout with bright living areas, a functional kitchen equipped with a stainless steel fridge and stove, and a private backyard deck ...",
+  "imageCount": 5,
+  "imageUrls": [
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/35/35df823b-e642-4830-86fa-da9c18655c29?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/95/9581b293-974d-4b8a-9a9c-bcc14c2fe144?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c8/c851cd32-c301-4451-ab2e-24c595d3b462?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a6/a62b1106-459c-4192-b842-92385d81ca4c?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/43/430ec59b-61b9-4f63-ab7b-92220951a526?rule=kijijica-200-jpg"
+  ],
+  "categoryId": 37,
+  "url": "https://www.kijiji.ca/v-apartments-condos/hamilton/house-for-rent/1742775489",
+  "activationDate": "2026-08-30T18:18:11.000Z",
+  "sortingDate": "2026-08-30T21:26:18.000Z",
+  "adSource": "ORGANIC",
+  "location": {
+   "__typename": "RealEstateListingLocation",
+   "id": 80014,
+   "name": "Hamilton",
+   "address": "Guelph, ON, N1R",
+   "distance": null,
+   "nearestIntersection": [
+    "Kirkwall Road",
+    "County Road 97"
+   ],
+   "coordinates": {
+    "__typename": "LocationCoordinates",
+    "latitude": 43.37462,
+    "longitude": -80.17148
+   },
+   "neighbourhoodInfo": {
+    "__ref": "NeighbourhoodInfo:g20_dpxnd0c5"
+   }
+  },
+  "price": {
+   "__typename": "StandardAmountPrice",
+   "type": "FIXED",
+   "amount": 320000,
+   "originalAmount": null
+  },
+  "flags": {
+   "__typename": "RealEstateListingFlags",
+   "categorySpecificBadge": false,
+   "priceDrop": false,
+   "showcase": false,
+   "topAd": false,
+   "highlight": false,
+   "shippedBySeller": null,
+   "isPromotionProvTopAd": null,
+   "isPromotionTopAd": null,
+   "virtualTour": false
+  },
+  "posterInfo": {
+   "__typename": "PosterInfo",
+   "posterId": "1011842421",
+   "rating": 5,
+   "verified": false
+  },
+  "attributes": {
+   "__typename": "RealEstateListingAttributes",
+   "all": [
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "heat",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dateavailable",
+     "canonicalValues": [
+      "2026-08-31T00:00:00Z"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "hydro",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "yard",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "visualaids",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "barrierfreeentrancesandramps",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberparkingspots",
+     "canonicalValues": [
+      "2"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "balcony",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinbuilding",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "elevator",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbathrooms",
+     "canonicalValues": [
+      "40"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "furnished",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "wheelchairaccessible",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "cabletv",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbedrooms",
+     "canonicalValues": [
+      "3"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "accessiblewashroomsinsuite",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "bicycleparking",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "forrentbyhousing",
+     "canonicalValues": [
+      "ownr"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "concierge",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "braillelabels",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "unittype",
+     "canonicalValues": [
+      "townhouse"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "termagreement",
+     "canonicalValues": [
+      "rentdeferral"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "fridgefreezer",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dishwasher",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "pool",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinunit",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "petsallowed",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "areainfeet",
+     "canonicalValues": [
+      "2400"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "water",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "audioprompts",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "airconditioning",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "twentyfourhoursecurity",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "smokingpermitted",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "agreementtype",
+     "canonicalValues": [
+      "one-year"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "storagelocker",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "gym",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "rentalsvirtualoptions",
+     "canonicalValues": [
+      "onlineapplication",
+      "videochat"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "internet",
+     "canonicalValues": [
+      "0"
+     ]
+    }
+   ]
+  }
+ },
+ "NeighbourhoodInfo:g20_dpxnd0c5": {
+  "__typename": "NeighbourhoodInfo",
+  "id": "g20_dpxnd0c5",
+  "name": "Flamborough"
+ },
+ "RealEstateListing:1742784930": {
+  "__typename": "RealEstateListing",
+  "id": "1742784930",
+  "title": "Live Work Live - Cozy Century Home",
+  "description": "Excellent Hamilton Downtown Location Charming Hamilton century house for rent. Available soon! Enjoy the comfort of this entire newly renovated cozy century one bedroom. One floor home, with new ...",
+  "imageCount": 10,
+  "imageUrls": [
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1f/1fac4233-66a8-4bb6-a57c-4256ae497032?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/99/992869ff-14e8-4308-ba12-db6638093e26?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/17/175959cf-dc7a-43f4-8d50-dca45fb251e2?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1f/1f96fbb6-ebd3-4399-b91e-529f5bf0066b?rule=kijijica-200-jpg",
+   "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6e/6e3ba7ad-d21e-4d67-9d72-edb25467e38b?rule=kijijica-200-jpg"
+  ],
+  "categoryId": 37,
+  "url": "https://www.kijiji.ca/v-apartments-condos/hamilton/live-work-live-cozy-century-home/1742784930",
+  "activationDate": "2026-08-30T21:23:25.000Z",
+  "sortingDate": "2026-08-30T21:23:25.000Z",
+  "adSource": "ORGANIC",
+  "location": {
+   "__typename": "RealEstateListingLocation",
+   "id": 80014,
+   "name": "Hamilton",
+   "address": "193 Market Street, Hamilton, ON",
+   "distance": null,
+   "nearestIntersection": [
+    "Queen Street North",
+    "Market Street"
+   ],
+   "coordinates": {
+    "__typename": "LocationCoordinates",
+    "latitude": 43.26004,
+    "longitude": -79.87822
+   },
+   "neighbourhoodInfo": {
+    "__ref": "NeighbourhoodInfo:g10_dpxnn7wu"
+   }
+  },
+  "price": {
+   "__typename": "StandardAmountPrice",
+   "type": "FIXED",
+   "amount": 215000,
+   "originalAmount": null
+  },
+  "flags": {
+   "__typename": "RealEstateListingFlags",
+   "categorySpecificBadge": false,
+   "priceDrop": false,
+   "showcase": false,
+   "topAd": false,
+   "highlight": false,
+   "shippedBySeller": null,
+   "isPromotionProvTopAd": null,
+   "isPromotionTopAd": null,
+   "virtualTour": false
+  },
+  "posterInfo": {
+   "__typename": "PosterInfo",
+   "posterId": "65796116",
+   "rating": null,
+   "verified": false
+  },
+  "attributes": {
+   "__typename": "RealEstateListingAttributes",
+   "all": [
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "heat",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dateavailable",
+     "canonicalValues": [
+      "2026-11-01T00:00:00Z"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "hydro",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "yard",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "visualaids",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "barrierfreeentrancesandramps",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberparkingspots",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "balcony",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinbuilding",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "elevator",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbathrooms",
+     "canonicalValues": [
+      "10"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "furnished",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "wheelchairaccessible",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "cabletv",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "numberbedrooms",
+     "canonicalValues": [
+      "1.5"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "accessiblewashroomsinsuite",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "bicycleparking",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "forrentbyhousing",
+     "canonicalValues": [
+      "ownr"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "concierge",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "braillelabels",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "unittype",
+     "canonicalValues": [
+      "house"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "fridgefreezer",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "dishwasher",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "pool",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "laundryinunit",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "petsallowed",
+     "canonicalValues": [
+      "limited"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "areainfeet",
+     "canonicalValues": [
+      "725"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "water",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "audioprompts",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "airconditioning",
+     "canonicalValues": [
+      "1"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "twentyfourhoursecurity",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "smokingpermitted",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "agreementtype",
+     "canonicalValues": [
+      "one-year"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "storagelocker",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "gym",
+     "canonicalValues": [
+      "0"
+     ]
+    },
+    {
+     "__typename": "ListingAttributeV2",
+     "canonicalName": "internet",
+     "canonicalValues": [
+      "0"
+     ]
+    }
+   ]
+  }
+ },
+ "NeighbourhoodInfo:g10_dpxnn7wu": {
+  "__typename": "NeighbourhoodInfo",
+  "id": "g10_dpxnn7wu",
+  "name": "Central"
+ }
+}
