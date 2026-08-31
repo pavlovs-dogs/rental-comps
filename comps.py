@@ -1377,6 +1377,13 @@ EXPECTED_QUERIES = [
     {"name": "hamilton-3bed-whole", "region": "hamilton",
      "point": [43.2506661, -79.9335818], "label": "14 Butty Place, Hamilton, ON",
      "beds": 3, "class": "whole", "rent": 3000, "page": True},
+    # Up by Waterdown, inside 3 km of the north edge of the Hamilton feed, so
+    # this one carries the "some comps may be filed under Halton" hint — the
+    # only thing the website works out from scratch instead of reading off the
+    # export, and therefore the one that most needs checking.
+    {"name": "hamilton-north-edge", "region": "hamilton",
+     "point": [43.325, -79.90], "label": "Waterdown, ON",
+     "beds": 3, "class": "whole", "rent": 2900, "page": True},
 ]
 
 

@@ -1,0 +1,82 @@
+{
+ "query": {
+  "name": "hamilton-north-edge",
+  "region": "hamilton",
+  "point": [
+   43.325,
+   -79.9
+  ],
+  "label": "Waterdown, ON",
+  "beds": 3,
+  "class": "whole",
+  "rent": 2900
+ },
+ "date": "2026-08-30",
+ "n": 2,
+ "median": 3300.0,
+ "q1": 3250.0,
+ "q3": 3350.0,
+ "min": 3200.0,
+ "max": 3400.0,
+ "all_in_median": 3610.0,
+ "percentile": 0,
+ "grid": [
+  {
+   "radius": 1.0,
+   "exact": {
+    "n": 0,
+    "median": null
+   },
+   "pm1": {
+    "n": 1,
+    "median": 3650.0
+   }
+  },
+  {
+   "radius": 2.0,
+   "exact": {
+    "n": 1,
+    "median": 3200.0
+   },
+   "pm1": {
+    "n": 3,
+    "median": 3200.0
+   }
+  },
+  {
+   "radius": 3.0,
+   "exact": {
+    "n": 2,
+    "median": 3300.0
+   },
+   "pm1": {
+    "n": 5,
+    "median": 3400.0
+   }
+  },
+  {
+   "radius": 5.0,
+   "exact": {
+    "n": 2,
+    "median": 3300.0
+   },
+   "pm1": {
+    "n": 5,
+    "median": 3400.0
+   }
+  }
+ ],
+ "unclassified": 3,
+ "comp_ids": [
+  "1742419607",
+  "1741396074"
+ ],
+ "headline": [
+  "**n = 2** comparable 3-bed whole homes (house / townhouse / duplex) within 3 km of Waterdown, ON (feed: hamilton).",
+  "**Only 2 comps — too few to trust a median. Read the sensitivity table below instead.**",
+  "Asking: median $3,300, middle half $3,250–$3,350, range $3,200–$3,400. Est. all-in: median $3,610.",
+  "Your $2,900 sits at the **0th percentile** of asking rent — 0% of these comps ask less.",
+  "This address is within 3 km of the north edge of the Hamilton feed, so some comps may be filed under a neighbouring region. To include them: `--regions hamilton,halton`."
+ ],
+ "html": "<h1>3-bed whole near Waterdown, ON</h1>\n<p class=\"sub\">Feed: hamilton · 2026-08-30</p>\n<p><strong>n = 2</strong> comparable 3-bed whole homes (house / townhouse / duplex) within 3 km of Waterdown, ON (feed: hamilton).</p><p><strong>Only 2 comps — too few to trust a median. Read the sensitivity table below instead.</strong></p><p>Asking: median $3,300, middle half $3,250–$3,350, range $3,200–$3,400. Est. all-in: median $3,610.</p><p>Your $2,900 sits at the <strong>0th percentile</strong> of asking rent — 0% of these comps ask less.</p><p>This address is within 3 km of the north edge of the Hamilton feed, so some comps may be filed under a neighbouring region. To include them: <code>--regions hamilton,halton</code>.</p>\n<h2>The 2 comps</h2>\n<div class=\"wrap\"><table><thead><tr><th>ad</th><th class=\"num\">asking</th><th class=\"num\">est. all-in</th><th>beds</th><th>baths</th><th class=\"num\">ft²</th><th>kind</th><th>laundry</th><th>parking</th><th>included</th><th class=\"num\">km</th><th>neighbourhood</th><th>listed by</th><th>posted</th></tr></thead><tbody><tr><td><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/brand-new-3-bedroom-townhouse-for-rent-waterdown-2-parking/1742419607\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Brand-New 3-Bedroom Townhouse for Rent – Waterdown | 2 Parking\">Brand-New 3-Bedroom Townhouse for Rent – Waterd…</a></td><td class=\"num\"><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/brand-new-3-bedroom-townhouse-for-rent-waterdown-2-parking/1742419607\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"Brand-New 3-Bedroom Townhouse for Rent – Waterdown | 2 Parking\">$3,200</a></td><td class=\"num\">$3,510</td><td>3</td><td>2.5</td><td class=\"num\">1,600</td><td>whole</td><td>in unit</td><td>2</td><td>none</td><td class=\"num\">1.8</td><td>Waterdown</td><td>landlord</td><td>7d ago</td></tr><tr><td><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/282-great-falls-boulevard-hamilton-waterdown-ontario/1741396074\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"282 GREAT FALLS BOULEVARD Hamilton (Waterdown), Ontario\">282 GREAT FALLS BOULEVARD Hamilton (Waterdown),…</a></td><td class=\"num\"><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/282-great-falls-boulevard-hamilton-waterdown-ontario/1741396074\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"282 GREAT FALLS BOULEVARD Hamilton (Waterdown), Ontario\">$3,400</a></td><td class=\"num\">$3,710</td><td>3</td><td>3</td><td class=\"num\"></td><td>whole</td><td>none</td><td>?</td><td>none</td><td class=\"num\">2.9</td><td>Waterdown</td><td>agent</td><td>29d ago</td></tr></tbody></table></div><p class=\"note\">Median all-in cost per square foot: $2.19 (over the 1 comp that gave a size).</p>\n<h2>If we widen the net</h2>\n<p class=\"note\">The honest check on the headline: how many comps, and what median, at each\nradius and bedroom tolerance.</p>\n<div class=\"wrap\"><table><thead><tr><th>radius</th><th class=\"num\">n (exactly 3 bed)</th><th class=\"num\">median asking</th><th class=\"num\">n (±1 bed)</th><th class=\"num\">median asking</th></tr></thead><tbody><tr><td>1 km</td><td class=\"num\">0</td><td class=\"num\"></td><td class=\"num\">1</td><td class=\"num\">$3,650</td></tr><tr><td>2 km</td><td class=\"num\">1</td><td class=\"num\">$3,200</td><td class=\"num\">3</td><td class=\"num\">$3,200</td></tr><tr><td>3 km ←</td><td class=\"num\">2</td><td class=\"num\">$3,300</td><td class=\"num\">5</td><td class=\"num\">$3,400</td></tr><tr><td>5 km</td><td class=\"num\">2</td><td class=\"num\">$3,300</td><td class=\"num\">5</td><td class=\"num\">$3,400</td></tr></tbody></table></div>\n<h2>Unclassified nearby (3)</h2>\n<p class=\"note\">Same bedrooms, same radius, but the ad never says what kind of unit it is.\nThese are in <strong>no</strong> statistic above — check them by hand.</p>\n<div class=\"wrap\"><table><thead><tr><th>ad</th><th class=\"num\">asking</th><th class=\"num\">est. all-in</th><th>beds</th><th>baths</th><th class=\"num\">ft²</th><th>kind</th><th>laundry</th><th>parking</th><th>included</th><th class=\"num\">km</th><th>neighbourhood</th><th>listed by</th><th>posted</th></tr></thead><tbody><tr><td><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/39-golden-iris-crescent-hamilton-waterdown-ontario/1740800331\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"39 GOLDEN IRIS CRESCENT Hamilton (Waterdown), Ontario\">39 GOLDEN IRIS CRESCENT Hamilton (Waterdown), O…</a></td><td class=\"num\"><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/39-golden-iris-crescent-hamilton-waterdown-ontario/1740800331\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"39 GOLDEN IRIS CRESCENT Hamilton (Waterdown), Ontario\">$3,200</a></td><td class=\"num\">$3,510</td><td>3</td><td>3</td><td class=\"num\"></td><td>unknown</td><td>none</td><td>?</td><td>none</td><td class=\"num\">2.8</td><td></td><td>agent</td><td>42d ago</td></tr><tr><td><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/24-gunby-boulevard-hamilton-waterdown-ontario/1742663572\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"24 GUNBY BOULEVARD Hamilton (Waterdown), Ontario\">24 GUNBY BOULEVARD Hamilton (Waterdown), Ontario</a></td><td class=\"num\"><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/24-gunby-boulevard-hamilton-waterdown-ontario/1742663572\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"24 GUNBY BOULEVARD Hamilton (Waterdown), Ontario\">$3,399</a></td><td class=\"num\">$3,709</td><td>3</td><td>4</td><td class=\"num\"></td><td>unknown</td><td>none</td><td>?</td><td>none</td><td class=\"num\">1.7</td><td>Waterdown</td><td>agent</td><td>2d ago</td></tr><tr><td><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/57-macbean-crescent-hamilton-waterdown-ontario/1741671769\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"57 MACBEAN CRESCENT Hamilton (Waterdown), Ontario\">57 MACBEAN CRESCENT Hamilton (Waterdown), Ontar…</a></td><td class=\"num\"><a href=\"https://www.kijiji.ca/v-apartments-condos/hamilton/57-macbean-crescent-hamilton-waterdown-ontario/1741671769\" target=\"_blank\" rel=\"noopener noreferrer\" title=\"57 MACBEAN CRESCENT Hamilton (Waterdown), Ontario\">$3,600</a></td><td class=\"num\">$3,910</td><td>3</td><td>3</td><td class=\"num\"></td><td>unknown</td><td>none</td><td>?</td><td>none</td><td class=\"num\">1.7</td><td></td><td>agent</td><td>23d ago</td></tr></tbody></table></div>\n<hr>\n<p class=\"note\">Where the ads came from: parsed 1410, usable 781, posted over 45 days ago 544, same unit posted twice 61, no asking rent 22, rent outside $400–$20000 2.</p>\n<p class=\"note\">Ads reachable in each feed: Hamilton 1,410 of 1,410.</p>\n<p class=\"note\">All-in = asking rent + $90 heat + $110 hydro + $40 water + $70 internet for whichever the ad marks as <em>not</em> included. An ad that says nothing about a utility is not charged for it.</p>\n"
+}
